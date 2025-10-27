@@ -1,0 +1,51 @@
+body {
+  background-color: aqua;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-top: 20px;
+}
+
+form {
+  border: 3px solid blue;
+  width: 350px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: aqua;
+}
+
+form > div {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+label {
+  display: inline-block;
+  width: 120px;
+  text-align: right;
+  margin-right: 10px;
+}
+
+input {
+  width: 180px;
+  padding: 5px;
+  border: 1px solid white;
+  border-radius: 0;
+}
+
+.gender label {
+  width: auto;
+  text-align: left;
+  margin-right: 15px;
+}
+
+.invia input {
+  width: 100px;
+  padding: 7px;
+  border: 1px solid green;
+  background-color: lightgreen;
+  border-radius: 0;
+  font-weight: bold;
+}
