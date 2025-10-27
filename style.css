@@ -13,7 +13,7 @@ form {
   width: 350px;
   margin: 30px auto;
   padding: 20px;
-  background-color: aqua;
+  background-color: darkgray;
 }
 
 form > div {
@@ -49,3 +49,4 @@ input {
   border-radius: 0;
   font-weight: bold;
 }
+
